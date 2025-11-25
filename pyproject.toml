@@ -1,0 +1,22 @@
+[project]
+name = "cli_agents"
+version = "0.1.0"
+description = "A CLI Agent"
+authors = [
+    {name = "Lorenze ", email = "lorenzejaytech@gmail.com"},
+]
+dependencies = [
+    "crewai[google-genai]==1.6.0",
+    "crewai-tools",
+    "click",
+    "pydantic",
+    "exa-py>=2.0.1",
+]
+requires-python = ">=3.10"
+
+[project.scripts]
+cli-agents = "cli_agents.main:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
